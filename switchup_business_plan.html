@@ -1,759 +1,296 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2487.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #5a5a5a; -webkit-text-stroke: #5a5a5a}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #570002; -webkit-text-stroke: #570002}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #f6000b; -webkit-text-stroke: #f6000b}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #3c3f43; -webkit-text-stroke: #3c3f43}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0b2981; -webkit-text-stroke: #0b2981}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #156536; -webkit-text-stroke: #156536}
-    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; min-height: 16.0px}
-    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #0000ff}
-    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #175f20; -webkit-text-stroke: #175f20}
-    span.s1 {font-kerning: none; background-color: #e7edf5}
-    span.s2 {font-kerning: none; color: #f6000b; background-color: #e7edf5; -webkit-text-stroke: 0px #f6000b}
-    span.s3 {font-kerning: none; color: #1f1f1f; background-color: #e7edf5; -webkit-text-stroke: 0px #1f1f1f}
-    span.s4 {font-kerning: none; background-color: #e7edf5; -webkit-text-stroke: 0px #000000}
-    span.s5 {font-kerning: none; color: #0000ff; background-color: #e7edf5; -webkit-text-stroke: 0px #0000ff}
-    span.s6 {font-kerning: none; color: #570002; background-color: #e7edf5; -webkit-text-stroke: 0px #570002}
-    span.s7 {font-kerning: none; color: #175f20; background-color: #e7edf5; -webkit-text-stroke: 0px #175f20}
-    span.s8 {font-kerning: none; color: #0b2981; background-color: #e7edf5; -webkit-text-stroke: 0px #0b2981}
-    span.s9 {font-kerning: none; color: #156536; background-color: #e7edf5; -webkit-text-stroke: 0px #156536}
-    span.s10 {font-kerning: none; color: #5a00b6; background-color: #e7edf5; -webkit-text-stroke: 0px #5a00b6}
-    span.s11 {font-kerning: none}
-    span.s12 {font-kerning: none; color: #0000ff; background-color: #e7edf5}
-    span.s13 {font-kerning: none; color: #91330c; background-color: #e7edf5; -webkit-text-stroke: 0px #91330c}
-    span.s14 {font-kerning: none; color: #125c5a; background-color: #e7edf5; -webkit-text-stroke: 0px #125c5a}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Curator — A-to-Z Product & Technical Specification</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f7f5f2;
+    }
   </style>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">html</span><span class="s4"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s5">"en"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s4"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s1">Switchup Portugal: Interactive Business Plan</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.jsdelivr.net/npm/chart.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">link</span><span class="s4"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"preconnect"</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.googleapis.com"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">link</span><span class="s4"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"preconnect"</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.gstatic.com"</span><span class="s4"> </span><span class="s2">crossorigin</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">link</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"</span><span class="s4"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"stylesheet"</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Chosen Palette: Calm Harmony --&gt;</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Application Structure Plan: The application is designed as a single-page, scrollable dashboard. A sticky navigation bar allows users to jump to key sections: Executive Summary, Market Opportunity, The Solution, Growth Plan, Operations, and Partnership. This structure transforms a traditional business plan into an engaging, explorable narrative. It starts with the high-level opportunity (big numbers), allows a deep dive into the specific markets (Lisbon vs. Porto), presents the business model, outlines the future vision with interactive projections, details the operational costs, and concludes with the formal proposal. This flow was chosen to guide stakeholders logically from the 'why' to the 'how', making complex data easily digestible and facilitating quick access to specific areas of interest. --&gt;</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Visualization &amp; Content Choices:<span class="Apple-converted-space"> </span></span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span>- Executive Summary KPIs: Goal=Inform, Viz=Dynamic Counters, Interaction=On-scroll animation. Justification: Immediately grabs attention with key metrics.</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span>- Market Analysis: Goal=Compare, Viz=Toggable Cards &amp; Stacked Bar Chart (Chart.js), Interaction=User clicks to switch between Lisbon/Porto data. Justification: Enables direct comparison and visually highlights the 'addressable market' for transformation, which is central to the business case.</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span>- 5-Year Projections: Goal=Show Change, Viz=Line Chart (Chart.js), Interaction=Hover on data points for yearly details. Justification: Clearly illustrates the growth trajectory and provides granular data on demand.</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span>- Operational Costs: Goal=Inform, Viz=Donut Chart (Chart.js), Interaction=Hover for segment details. Justification: Offers a quick, intuitive breakdown of the planned annual budget.</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span>- Service Model/Team/Partnership: Goal=Organize/Inform, Viz=Styled HTML/CSS Cards &amp; Text, Interaction=Static. Justification: Presents structured, formal information clearly without unnecessary complexity.</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">    </span>--&gt;</span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. --&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">body</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">font-family:</span><span class="s1"> </span><span class="s7">'Inter'</span><span class="s1">, </span><span class="s8">sans-serif</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#F8F7F4</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s8">#333</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.chart-container</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">position:</span><span class="s1"> </span><span class="s8">relative</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s9">100%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">max-width:</span><span class="s1"> </span><span class="s9">800px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">margin-left:</span><span class="s1"> </span><span class="s8">auto</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">margin-right:</span><span class="s1"> </span><span class="s8">auto</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s9">350px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">max-height:</span><span class="s1"> </span><span class="s9">45vh</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>@</span><span class="s6">media</span><span class="s1"> (</span><span class="s6">min-width:</span><span class="s1"> 768</span><span class="s6">px</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>.chart-container {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s9">400px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">.stat-card</span><span class="s1"> {</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">white</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">0.75rem</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">1.5rem</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> </span><span class="s9">4px</span><span class="s1"> </span><span class="s9">6px</span><span class="s1"> </span><span class="s9">-1px</span><span class="s1"> </span><span class="s8">rgb(</span><span class="s9">0</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> / </span><span class="s9">0.1</span><span class="s8">)</span><span class="s1">, </span><span class="s9">0</span><span class="s1"> </span><span class="s9">2px</span><span class="s1"> </span><span class="s9">4px</span><span class="s1"> </span><span class="s9">-2px</span><span class="s1"> </span><span class="s8">rgb(</span><span class="s9">0</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> / </span><span class="s9">0.1</span><span class="s8">)</span><span class="s1">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s2">transition:</span><span class="s4"> </span><span class="s1">transform</span><span class="s4"> </span><span class="s9">0.3s</span><span class="s4"> </span><span class="s1">ease</span><span class="s4">, </span><span class="s1">box-shadow</span><span class="s4"> </span><span class="s9">0.3s</span><span class="s4"> </span><span class="s1">ease</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.stat-card:hover</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transform:</span><span class="s1"> </span><span class="s8">translateY(</span><span class="s9">-5px</span><span class="s8">)</span><span class="s1">;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> </span><span class="s1">10px</span><span class="s4"> </span><span class="s1">15px</span><span class="s4"> </span><span class="s1">-3px</span><span class="s4"> </span><span class="s8">rgb(</span><span class="s1">0</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> / </span><span class="s1">0.1</span><span class="s8">)</span><span class="s4">, </span><span class="s1">0</span><span class="s4"> </span><span class="s1">4px</span><span class="s4"> </span><span class="s1">6px</span><span class="s4"> </span><span class="s1">-2px</span><span class="s4"> </span><span class="s8">rgb(</span><span class="s1">0</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> / </span><span class="s1">0.1</span><span class="s8">)</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">.nav-link</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transition:</span><span class="s1"> </span><span class="s8">color</span><span class="s1"> </span><span class="s9">0.3s</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.nav-link:hover</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s8">#A58A5C</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.active-tab</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-bottom:</span><span class="s1"> </span><span class="s9">2px</span><span class="s1"> </span><span class="s8">solid</span><span class="s1"> </span><span class="s8">#A58A5C</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s8">#A58A5C</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">font-weight:</span><span class="s1"> </span><span class="s9">600</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.section-title</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s8">#3D405B</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">.kpi-value</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">color:</span><span class="s1"> </span><span class="s8">#A58A5C</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.gemini-modal</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s8">none</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">position:</span><span class="s1"> </span><span class="s8">fixed</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">z-index:</span><span class="s1"> </span><span class="s9">1000</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">left:</span><span class="s1"> </span><span class="s9">0</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">top:</span><span class="s1"> </span><span class="s9">0</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s9">100%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s9">100%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">overflow:</span><span class="s1"> </span><span class="s8">auto</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s1"> </span><span class="s8">rgba(</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0.4</span><span class="s8">)</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s8">center</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">align-items:</span><span class="s1"> </span><span class="s8">center</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.gemini-modal-content</span><span class="s4"> {</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#fefefe</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">24px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">0.75rem</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s9">90%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">max-width:</span><span class="s1"> </span><span class="s9">600px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> </span><span class="s9">10px</span><span class="s1"> </span><span class="s9">25px</span><span class="s1"> </span><span class="s8">rgba(</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0</span><span class="s1">,</span><span class="s9">0.2</span><span class="s8">)</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s8">flex</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">flex-direction:</span><span class="s4"> </span><span class="s8">column</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">gap:</span><span class="s1"> </span><span class="s9">16px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.chat-container</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s9">400px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">overflow-y:</span><span class="s1"> </span><span class="s8">auto</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border:</span><span class="s1"> </span><span class="s9">1px</span><span class="s1"> </span><span class="s8">solid</span><span class="s1"> </span><span class="s8">#e5e7eb</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">0.5rem</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s8">flex</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">flex-direction:</span><span class="s4"> </span><span class="s8">column</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">gap:</span><span class="s1"> </span><span class="s9">8px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.user-message</span><span class="s4"> {</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#e2e8f0</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">8px</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">align-self:</span><span class="s1"> </span><span class="s8">flex-end</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">max-width:</span><span class="s1"> </span><span class="s9">80%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.ai-message</span><span class="s4"> {</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#d1fae5</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">8px</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">align-self:</span><span class="s1"> </span><span class="s8">flex-start</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">max-width:</span><span class="s1"> </span><span class="s9">80%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.loading-indicator</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s8">none</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s8">center</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">align-items:</span><span class="s1"> </span><span class="s8">center</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s9">1rem</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.loading-dot</span><span class="s4"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">height:</span><span class="s1"> </span><span class="s9">12px</span><span class="s1">;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s4"> </span><span class="s8">#A58A5C</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s9">50%</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">margin:</span><span class="s1"> </span><span class="s9">0</span><span class="s1"> </span><span class="s9">4px</span><span class="s1">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s2">animation:</span><span class="s4"> </span><span class="s1">dot-bounce</span><span class="s4"> </span><span class="s9">0.6s</span><span class="s4"> </span><span class="s1">infinite</span><span class="s4"> </span><span class="s1">alternate</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.loading-dot:nth-child</span><span class="s4">(2) { </span><span class="s2">animation-delay:</span><span class="s4"> </span><span class="s9">0.2s</span><span class="s4">; }</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.loading-dot:nth-child</span><span class="s4">(3) { </span><span class="s2">animation-delay:</span><span class="s4"> </span><span class="s9">0.4s</span><span class="s4">; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s10">@keyframes</span><span class="s1"> </span><span class="s8">dot-bounce</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s8">from</span><span class="s1"> { </span><span class="s2">transform:</span><span class="s1"> </span><span class="s8">translateY(</span><span class="s9">0</span><span class="s8">)</span><span class="s1">; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s8">to</span><span class="s1"> { </span><span class="s2">transform:</span><span class="s1"> </span><span class="s8">translateY(</span><span class="s9">-10px</span><span class="s8">)</span><span class="s1">; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s3">&lt;</span><span class="s6">body</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"antialiased"</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">header</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"header"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">nav</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"container mx-auto px-6 py-4 flex justify-between items-center"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h1</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s4">Switchup</span><span class="s3">&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-[#A58A5C]"</span><span class="s3">&gt;</span><span class="s4">.Portugal</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;&lt;/</span><span class="s6">h1</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"hidden md:flex space-x-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#summary"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Summary</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#opportunity"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Opportunity</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#solution"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Solution</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#growth"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Growth Plan</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#operations"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Operations</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#partnership"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Partnership</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"open-gemini-modal-btn"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"px-4 py-2 bg-blue-500 text-white rounded-full text-sm font-medium hover:bg-blue-600 transition-colors"</span><span class="s3">&gt;</span><span class="s4">Ask AI ✨</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"md:hidden flex items-center gap-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"open-gemini-modal-btn-mobile"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"px-3 py-1 bg-blue-500 text-white rounded-full text-sm font-medium hover:bg-blue-600 transition-colors"</span><span class="s3">&gt;</span><span class="s4">Ask AI ✨</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"menu-btn"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-gray-600 focus:outline-none"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">svg</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-6 h-6"</span><span class="s4"> </span><span class="s2">fill</span><span class="s3">=</span><span class="s1">"none"</span><span class="s4"> </span><span class="s2">stroke</span><span class="s3">=</span><span class="s1">"currentColor"</span><span class="s4"> </span><span class="s2">viewBox</span><span class="s3">=</span><span class="s1">"0 0 24 24"</span><span class="s4"> </span><span class="s2">xmlns</span><span class="s3">=</span><span class="s1">"http://www.w3.org/2000/svg"</span><span class="s3">&gt;&lt;</span><span class="s6">path</span><span class="s4"> </span><span class="s2">stroke-linecap</span><span class="s3">=</span><span class="s1">"round"</span><span class="s4"> </span><span class="s2">stroke-linejoin</span><span class="s3">=</span><span class="s1">"round"</span><span class="s4"> </span><span class="s2">stroke-width</span><span class="s3">=</span><span class="s1">"2"</span><span class="s4"> </span><span class="s2">d</span><span class="s3">=</span><span class="s1">"M4 6h16M4 12h16m-7 6h7"</span><span class="s3">&gt;&lt;/</span><span class="s6">path</span><span class="s3">&gt;&lt;/</span><span class="s6">svg</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">nav</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"mobile-menu"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"hidden md:hidden px-6 pb-4 flex flex-col space-y-2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#summary"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Summary</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#opportunity"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Opportunity</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#solution"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Solution</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#growth"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Growth Plan</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#operations"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Operations</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">a</span><span class="s4"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"#partnership"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"nav-link block text-gray-600"</span><span class="s3">&gt;</span><span class="s4">Partnership</span><span class="s3">&lt;/</span><span class="s6">a</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">header</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">main</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"container mx-auto px-6 py-12"</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"summary"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mb-20 text-center"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl md:text-5xl font-bold section-title mb-4"</span><span class="s3">&gt;</span><span class="s4">The Opportunity in Portugal</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"max-w-3xl mx-auto text-lg text-gray-600 mb-12"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>This plan outlines the strategic expansion of Switchup into Portugal's thriving real estate market. We've identified a significant opportunity in Lisbon and Porto, driven by a growing tech scene, an influx of international companies, and high demand for modern, flexible office spaces. The total addressable market for transformation and high-end management is substantial, with over 670,000 sqm of office space ripe for revitalization in these two cities alone.</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-1 md:grid-cols-3 gap-8"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"stat-card"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-semibold text-gray-500 mb-2"</span><span class="s3">&gt;</span><span class="s1">Total Addressable Market</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold kpi-value"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"kpi-sqm"</span><span class="s3">&gt;</span><span class="s4">0</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-500"</span><span class="s3">&gt;</span><span class="s1">sqm for transformation</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"stat-card"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-xl font-semibold text-gray-500 mb-2"</span><span class="s3">&gt;</span><span class="s4">5-Year Growth Target</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold kpi-value"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"kpi-growth"</span><span class="s3">&gt;</span><span class="s4">0</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-500"</span><span class="s3">&gt;</span><span class="s1">sqm under management</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"stat-card"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-xl font-semibold text-gray-500 mb-2"</span><span class="s3">&gt;</span><span class="s4">Projected Y5 Revenue</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold kpi-value"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"kpi-revenue"</span><span class="s3">&gt;</span><span class="s4">€0</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-500"</span><span class="s3">&gt;</span><span class="s1">Estimated Annual</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"opportunity"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mb-20"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold section-title text-center mb-12"</span><span class="s3">&gt;</span><span class="s4">Deep Dive: Market Analysis</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex justify-center mb-8 border-b"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"tab-lisbon"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"px-6 py-3 text-lg font-medium text-gray-600 focus:outline-none active-tab"</span><span class="s3">&gt;</span><span class="s4">Lisbon</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"tab-porto"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"px-6 py-3 text-lg font-medium text-gray-600 focus:outline-none"</span><span class="s3">&gt;</span><span class="s4">Porto</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"market-data-container"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card text-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-lg font-semibold text-gray-500"</span><span class="s3">&gt;</span><span class="s1">Total Office Stock</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl font-bold text-gray-800"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"data-total-stock"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card text-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-lg font-semibold text-gray-500"</span><span class="s3">&gt;</span><span class="s1">Class 'A' Stock</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl font-bold text-gray-800"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"data-class-a"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card text-center"</span><span class="s3">&gt;</span></p>
-<p class="p10"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s12">"text-lg font-semibold text-gray-500"</span><span class="s3">&gt;</span><span class="s4">Vacancy Rate</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl font-bold text-gray-800"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"data-vacancy"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card text-center bg-teal-50"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-lg font-semibold text-teal-800"</span><span class="s3">&gt;</span><span class="s1">Addressable Market</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-3xl font-bold text-teal-600"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"data-addressable"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-center text-gray-600 mb-6 max-w-2xl mx-auto"</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"chart-intro"</span><span class="s3">&gt;</span><span class="s1">This chart illustrates the composition of the office stock, highlighting the significant portion of Class B &amp; C spaces prime for transformation by Switchup.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"chart-container"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">canvas</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"marketChart"</span><span class="s3">&gt;&lt;/</span><span class="s6">canvas</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"solution"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mb-20 bg-white rounded-lg p-10 shadow-lg"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold section-title text-center mb-4"</span><span class="s3">&gt;</span><span class="s4">The Switchup 360° Solution</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto"</span><span class="s3">&gt;</span><span class="s1">We offer a fully integrated, end-to-end real estate service that moves clients from a capital-intensive (CAPEX) to a flexible operational model (OPEX). Our approach, inspired by innovative concepts like The Social Hub, creates dynamic, branded environments that foster productivity and employee satisfaction.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"p-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl mb-4 text-[#A58A5C]"</span><span class="s3">&gt;</span><span class="s4">🏢</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold mb-2"</span><span class="s3">&gt;</span><span class="s1">Portfolio Management</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Finding the perfect space to match your company's vision and growth.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"p-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl mb-4 text-[#A58A5C]"</span><span class="s3">&gt;</span><span class="s4">🎨</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold mb-2"</span><span class="s3">&gt;</span><span class="s1">Custom Design &amp; Build</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Crafting bespoke, inspiring work environments that embody your brand.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"p-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                     </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl mb-4 text-[#A58A5C]"</span><span class="s3">&gt;</span><span class="s4">⚙️</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold mb-2"</span><span class="s3">&gt;</span><span class="s1">Daily Operations</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Proactive, seamless management to ensure a premium workplace experience.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"p-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl mb-4 text-[#A58A5C]"</span><span class="s3">&gt;</span><span class="s4">📈</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-xl font-bold mb-2"</span><span class="s3">&gt;</span><span class="s1">Scalable Solutions</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Flexible financial models and strategies that prepare you for future growth.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"growth"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mb-20"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold section-title text-center mb-4"</span><span class="s3">&gt;</span><span class="s4">5-Year Growth &amp; Revenue Plan</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto"</span><span class="s3">&gt;</span><span class="s1">Our strategy targets aggressive but achievable growth in managed square meters across Lisbon and Porto, leading to substantial revenue streams. Hover over the chart to see yearly projections.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"chart-container"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">canvas</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"growthChart"</span><span class="s3">&gt;&lt;/</span><span class="s6">canvas</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"operations"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mb-20"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl font-bold section-title text-center mb-12"</span><span class="s3">&gt;</span><span class="s4">Operational Blueprint</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex flex-col md:flex-row gap-10"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"w-full md:w-1/2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold text-gray-700 mb-6 text-center"</span><span class="s3">&gt;</span><span class="s4">Lean &amp; Expert Local Team</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                     </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"space-y-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card p-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl mr-4"</span><span class="s3">&gt;</span><span class="s1">👑</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold"</span><span class="s3">&gt;</span><span class="s1">CEO (Adir Trabelsi)</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-sm text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Leads strategy, growth, and key partnerships.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                         </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card p-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl mr-4"</span><span class="s3">&gt;</span><span class="s1">📢</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold"</span><span class="s3">&gt;</span><span class="s1">Marketing Officer</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-sm text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Builds brand presence and lead generation.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                         </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card p-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl mr-4"</span><span class="s3">&gt;</span><span class="s1">🤝</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold"</span><span class="s3">&gt;</span><span class="s1">Customer Success</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-sm text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Ensures client satisfaction and retention.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                         </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card p-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl mr-4"</span><span class="s3">&gt;</span><span class="s1">📋</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold"</span><span class="s3">&gt;</span><span class="s1">Operations Manager</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-sm text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Manages project delivery and daily operations.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"stat-card p-4 flex items-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl mr-4"</span><span class="s3">&gt;</span><span class="s1">📎</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold"</span><span class="s3">&gt;</span><span class="s1">Secretary / Admin</span><span class="s3">&lt;/</span><span class="s6">h4</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-sm text-gray-600"</span><span class="s3">&gt;</span><span class="s1">Supports team and manages office administration.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"w-full md:w-1/2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                     </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold text-gray-700 mb-6 text-center"</span><span class="s3">&gt;</span><span class="s4">Annual Cost Breakdown</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p10"><span class="s4"><span class="Apple-converted-space">                     </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s12">"text-center text-gray-600 mb-4"</span><span class="s3">&gt;</span><span class="s4">Total Estimated Annual Costs: </span><span class="s3">&lt;</span><span class="s6">span</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s12">"font-bold"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s12">"total-costs"</span><span class="s3">&gt;</span><span class="s4">€0</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"chart-container h-[400px] md:h-auto"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s6">canvas</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"costChart"</span><span class="s3">&gt;&lt;/</span><span class="s6">canvas</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">section</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"partnership"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-gray-800 text-white rounded-lg p-12 mb-20"</span><span class="s3">&gt;</span></p>
-<p class="p10"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s12">"text-4xl font-bold text-center mb-6"</span><span class="s3">&gt;</span><span class="s4">The Partnership Proposal</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-center text-lg text-gray-300 mb-8 max-w-3xl mx-auto"</span><span class="s3">&gt;</span><span class="s1">To ensure strong local leadership and execution, we propose the formation of 'Switchup Portugal'. This local entity will be founded on a strategic partnership.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-gray-700 rounded-lg p-8 max-w-2xl mx-auto text-center"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl font-bold text-[#A58A5C] mb-4"</span><span class="s3">&gt;</span><span class="s1">Local Partnership Structure</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-lg"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>A locally incorporated company will be established, with a </span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold text-white"</span><span class="s3">&gt;</span><span class="s1">30% equity stake</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s1"> held by local partners </span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold text-white"</span><span class="s3">&gt;</span><span class="s1">Adir Trabelsi</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s1"> (serving as CEO) and </span><span class="s3">&lt;</span><span class="s6">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"font-bold text-white"</span><span class="s3">&gt;</span><span class="s1">Ariel Avram</span><span class="s3">&lt;/</span><span class="s6">span</span><span class="s3">&gt;</span><span class="s1">.</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"mt-4 text-gray-400"</span><span class="s3">&gt;</span><span class="s1">This structure incentivizes local success, aligns all parties towards the common goal of market leadership, and combines Switchup's global expertise with deep local market knowledge and execution capability.</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">section</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s6">main</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
-<p class="p6"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Gemini Modal --&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"gemini-modal"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"gemini-modal"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"gemini-modal-content"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex justify-between items-center pb-4 border-b border-gray-200"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">h3</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"text-2xl font-semibold"</span><span class="s3">&gt;</span><span class="s1">AI Assistant</span><span class="s3">&lt;/</span><span class="s6">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"close-gemini-modal-btn"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-gray-500 hover:text-gray-800"</span><span class="s3">&gt;</span><span class="s4">&amp;times;</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"chat-history"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"chat-container"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"ai-message"</span><span class="s3">&gt;</span><span class="s1">Hello! I'm your AI assistant for this business plan. Ask me anything you'd like to know about the content.</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"loading-indicator"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"loading-indicator"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"loading-dot"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"loading-dot"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"loading-dot"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"flex gap-2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">input</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"gemini-input"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex-grow p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"</span><span class="s4"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"Type your question..."</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"gemini-send-btn"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"p-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors"</span><span class="s3">&gt;</span><span class="s4">Send</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>document.addEventListener(</span><span class="s7">'DOMContentLoaded'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> menuBtn = document.getElementById(</span><span class="s7">'menu-btn'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> mobileMenu = document.getElementById(</span><span class="s7">'mobile-menu'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> openGeminiBtn = document.getElementById(</span><span class="s7">'open-gemini-modal-btn'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> openGeminiBtnMobile = document.getElementById(</span><span class="s7">'open-gemini-modal-btn-mobile'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> closeGeminiBtn = document.getElementById(</span><span class="s7">'close-gemini-modal-btn'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> geminiModal = document.getElementById(</span><span class="s7">'gemini-modal'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> geminiInput = document.getElementById(</span><span class="s7">'gemini-input'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> geminiSendBtn = document.getElementById(</span><span class="s7">'gemini-send-btn'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> chatHistory = document.getElementById(</span><span class="s7">'chat-history'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> loadingIndicator = document.getElementById(</span><span class="s7">'loading-indicator'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>menuBtn.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>mobileMenu.classList.toggle(</span><span class="s7">'hidden'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll(</span><span class="s7">'.nav-link'</span><span class="s1">).forEach(link =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                     </span></span><span class="s10">if</span><span class="s1"> (!mobileMenu.classList.contains(</span><span class="s7">'hidden'</span><span class="s1">)) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                         </span>mobileMenu.classList.add(</span><span class="s7">'hidden'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                     </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>openGeminiBtn.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; { geminiModal.style.display = </span><span class="s7">'flex'</span><span class="s1">; });</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>openGeminiBtnMobile.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; { geminiModal.style.display = </span><span class="s7">'flex'</span><span class="s1">; });</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>closeGeminiBtn.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; { geminiModal.style.display = </span><span class="s7">'none'</span><span class="s1">; });</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>window.addEventListener(</span><span class="s7">'click'</span><span class="s1">, (event) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">if</span><span class="s1"> (event.target === geminiModal) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>geminiModal.style.display = </span><span class="s7">'none'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> marketData = {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>lisbon: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>totalStock: </span><span class="s13">3500000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>classA: </span><span class="s13">1000000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>vacancy: </span><span class="s13">8</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>addressable: </span><span class="s13">500000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">get</span><span class="s1"> classB_C() { </span><span class="s10">return</span><span class="s1"> </span><span class="s10">this</span><span class="s1">.totalStock - </span><span class="s10">this</span><span class="s1">.classA; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>porto: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>totalStock: </span><span class="s13">1200000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>classA: </span><span class="s13">350000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>vacancy: </span><span class="s13">7</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>addressable: </span><span class="s13">170000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">get</span><span class="s1"> classB_C() { </span><span class="s10">return</span><span class="s1"> </span><span class="s10">this</span><span class="s1">.totalStock - </span><span class="s10">this</span><span class="s1">.classA; }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> operationalData = {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>salaries: </span><span class="s13">383701</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>officeRent: </span><span class="s13">60000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>marketing: </span><span class="s13">40000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>travel: </span><span class="s13">25000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>contingency: </span><span class="s13">20000</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>total: </span><span class="s13">528701</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> growthData = {</span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                </span>labels: [</span><span class="s1">'Year 1'</span><span class="s4">, </span><span class="s1">'Year 2'</span><span class="s4">, </span><span class="s1">'Year 3'</span><span class="s4">, </span><span class="s1">'Year 4'</span><span class="s4">, </span><span class="s1">'Year 5'</span><span class="s4">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>sqm: [</span><span class="s13">5000</span><span class="s1">, </span><span class="s13">15000</span><span class="s1">, </span><span class="s13">30000</span><span class="s1">, </span><span class="s13">50000</span><span class="s1">, </span><span class="s13">75000</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>revenue: [</span><span class="s13">750000</span><span class="s1">, </span><span class="s13">2250000</span><span class="s1">, </span><span class="s13">4500000</span><span class="s1">, </span><span class="s13">7500000</span><span class="s1">, </span><span class="s13">11250000</span><span class="s1">]<span class="Apple-converted-space"> </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> fullPlanContext = </span><span class="s7">`</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>The business plan is for Switchup's expansion into Portugal.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Executive Summary: Total Addressable Market (TAM) is 670,000 sqm for transformation in Lisbon and Porto. 5-Year Growth Target is 75,000 sqm under management. Projected Year 5 Revenue is €11,250,000.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Lisbon Market Data: Total Office Stock: 3.5M sqm. Class A Stock: 1M sqm. Vacancy Rate: 8%. Addressable Market: 500,000 sqm.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Porto Market Data: Total Office Stock: 1.2M sqm. Class A Stock: 350,000 sqm. Vacancy Rate: 7%. Addressable Market: 170,000 sqm.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Solution: We offer a 360-degree real estate service including portfolio management, custom design &amp; build, daily operations, and scalable solutions.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Team: CEO (Adir Trabelsi), Marketing Officer, Customer Success, Operations Manager, Secretary.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Partnership: A new local company will be formed. Local partners Adir Trabelsi and Ariel Avram will hold a 30% equity stake.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Operational Costs: Total estimated annual costs are €528,701, including Salaries: €383,701; Office Rent: €60,000; Marketing &amp; Comms: €40,000; Travel &amp; Expenses: €25,000; Contingency: €20,000.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>Growth Plan:</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>- Year 1: 5,000 sqm, €750,000 revenue.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>- Year 2: 15,000 sqm, €2,250,000 revenue.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>- Year 3: 30,000 sqm, €4,500,000 revenue.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>- Year 4: 50,000 sqm, €7,500,000 revenue.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">                </span>- Year 5: 75,000 sqm, €11,250,000 revenue.</span></p>
-<p class="p11"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s4">;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> handleGeminiQuery = </span><span class="s10">async</span><span class="s1"> (query) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>loadingIndicator.style.display = </span><span class="s7">'flex'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">try</span><span class="s1"> {</span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s4"> systemPrompt = </span><span class="s1">"You are a knowledgeable AI assistant for Switchup Portugal. Your role is to provide detailed and insightful answers about the business plan to a potential investor or partner. All your answers must be grounded in the data provided in this document. Do not invent new facts. If you don't know the answer based on the provided data, politely state that the information is not in the plan."</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> userQuery = </span><span class="s7">`</span><span class="s1">${fullPlanContext}</span><span class="s7">\n\nUser Question: </span><span class="s1">${query}</span><span class="s7">`</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> apiKey = </span><span class="s7">""</span><span class="s1">;<span class="Apple-converted-space"> </span></span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s4"> apiUrl = </span><span class="s1">`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=</span><span class="s4">${apiKey}</span><span class="s1">`</span><span class="s4">;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> payload = {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>contents: [{ parts: [{ text: userQuery }] }],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>systemInstruction: { parts: [{ text: systemPrompt }] },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>};</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">let</span><span class="s1"> response;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">let</span><span class="s1"> retries = </span><span class="s13">0</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> maxRetries = </span><span class="s13">3</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> delay = (ms) =&gt; </span><span class="s10">new</span><span class="s1"> </span><span class="s14">Promise</span><span class="s1">(res =&gt; setTimeout(res, ms));</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">while</span><span class="s1">(retries &lt; maxRetries) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s10">try</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>response = </span><span class="s10">await</span><span class="s1"> fetch(apiUrl, {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>method: </span><span class="s7">'POST'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>headers: { </span><span class="s7">'Content-Type'</span><span class="s1">: </span><span class="s7">'application/json'</span><span class="s1"> },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>body: </span><span class="s14">JSON</span><span class="s1">.stringify(payload)</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s10">if</span><span class="s1"> (response.status === </span><span class="s13">429</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>retries++;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s10">await</span><span class="s1"> delay(</span><span class="s14">Math</span><span class="s1">.pow(</span><span class="s13">2</span><span class="s1">, retries) * </span><span class="s13">1000</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s10">continue</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s10">break</span><span class="s1">;</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>} </span><span class="s10">catch</span><span class="s1"> (error) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>retries++;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s10">await</span><span class="s1"> delay(</span><span class="s14">Math</span><span class="s1">.pow(</span><span class="s13">2</span><span class="s1">, retries) * </span><span class="s13">1000</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s10">if</span><span class="s1"> (retries === maxRetries) </span><span class="s10">throw</span><span class="s1"> error;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">if</span><span class="s1"> (!response.ok) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s10">throw</span><span class="s1"> </span><span class="s10">new</span><span class="s1"> </span><span class="s14">Error</span><span class="s1">(</span><span class="s7">`API error: </span><span class="s1">${response.statusText}</span><span class="s7">`</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> result = </span><span class="s10">await</span><span class="s1"> response.json();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> text = result.candidates?.[</span><span class="s13">0</span><span class="s1">]?.content?.parts?.[</span><span class="s13">0</span><span class="s1">]?.text;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">if</span><span class="s1"> (text) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s10">const</span><span class="s1"> aiMessage = document.createElement(</span><span class="s7">'div'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>aiMessage.className = </span><span class="s7">'ai-message'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>aiMessage.textContent = text;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>chatHistory.appendChild(aiMessage);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>} </span><span class="s10">else</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s10">const</span><span class="s1"> errorMessage = document.createElement(</span><span class="s7">'div'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>errorMessage.className = </span><span class="s7">'ai-message'</span><span class="s1">;</span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                        </span>errorMessage.textContent = </span><span class="s1">'Sorry, I couldn\'t generate a response. Please try again.'</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>chatHistory.appendChild(errorMessage);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} </span><span class="s10">catch</span><span class="s1"> (error) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> errorMessage = document.createElement(</span><span class="s7">'div'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>errorMessage.className = </span><span class="s7">'ai-message'</span><span class="s1">;</span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                    </span>errorMessage.textContent = </span><span class="s1">'An error occurred. Please check your network connection and try again.'</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>chatHistory.appendChild(errorMessage);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} </span><span class="s10">finally</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>loadingIndicator.style.display = </span><span class="s7">'none'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>chatHistory.scrollTop = chatHistory.scrollHeight;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>geminiSendBtn.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">const</span><span class="s1"> query = geminiInput.value.trim();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">if</span><span class="s1"> (query) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> userMessage = document.createElement(</span><span class="s7">'div'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>userMessage.className = </span><span class="s7">'user-message'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>userMessage.textContent = query;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>chatHistory.appendChild(userMessage);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>geminiInput.value = </span><span class="s7">''</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>chatHistory.scrollTop = chatHistory.scrollHeight;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>handleGeminiQuery(query);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>geminiInput.addEventListener(</span><span class="s7">'keydown'</span><span class="s1">, (event) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">if</span><span class="s1"> (event.key === </span><span class="s7">'Enter'</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>event.preventDefault();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>geminiSendBtn.click();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> formatNumber = (num) =&gt; num.toString().replace(</span><span class="s6">/\B(?=(\d{3})+(?!\d))/</span><span class="s10">g</span><span class="s1">, </span><span class="s7">","</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> formatCurrency = (num) =&gt; </span><span class="s7">`€</span><span class="s1">${formatNumber(num)}</span><span class="s7">`</span><span class="s1">;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> kpiSqm = document.getElementById(</span><span class="s7">'kpi-sqm'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> kpiGrowth = document.getElementById(</span><span class="s7">'kpi-growth'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> kpiRevenue = document.getElementById(</span><span class="s7">'kpi-revenue'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> animateValue = (element, start, end, duration, isCurrency = </span><span class="s10">false</span><span class="s1">) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">let</span><span class="s1"> startTimestamp = </span><span class="s10">null</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">const</span><span class="s1"> step = (timestamp) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">if</span><span class="s1"> (!startTimestamp) startTimestamp = timestamp;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> progress = </span><span class="s14">Math</span><span class="s1">.min((timestamp - startTimestamp) / duration, </span><span class="s13">1</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">const</span><span class="s1"> value = </span><span class="s14">Math</span><span class="s1">.floor(progress * (end - start) + start);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>element.textContent = isCurrency ? formatCurrency(value) : formatNumber(value);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">if</span><span class="s1"> (progress &lt; </span><span class="s13">1</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>window.requestAnimationFrame(step);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>window.requestAnimationFrame(step);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> observer = </span><span class="s10">new</span><span class="s1"> </span><span class="s14">IntersectionObserver</span><span class="s1">(entries =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>entries.forEach(entry =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s10">if</span><span class="s1"> (entry.isIntersecting) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>animateValue(kpiSqm, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">670000</span><span class="s1">, </span><span class="s13">2000</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>animateValue(kpiGrowth, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">75000</span><span class="s1">, </span><span class="s13">2000</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>animateValue(kpiRevenue, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">11250000</span><span class="s1">, </span><span class="s13">2000</span><span class="s1">, </span><span class="s10">true</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>observer.unobserve(entry.target);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, { threshold: </span><span class="s13">0.5</span><span class="s1"> });</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>observer.observe(document.getElementById(</span><span class="s7">'summary'</span><span class="s1">));</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> dataTotalStock = document.getElementById(</span><span class="s7">'data-total-stock'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> dataClassA = document.getElementById(</span><span class="s7">'data-class-a'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> dataVacancy = document.getElementById(</span><span class="s7">'data-vacancy'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> dataAddressable = document.getElementById(</span><span class="s7">'data-addressable'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> chartIntro = document.getElementById(</span><span class="s7">'chart-intro'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">let</span><span class="s1"> marketChart;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> marketChartCanvas = document.getElementById(</span><span class="s7">'marketChart'</span><span class="s1">).getContext(</span><span class="s7">'2d'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> updateMarketData = (city) =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">const</span><span class="s1"> data = marketData[city];</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>dataTotalStock.textContent = </span><span class="s7">`</span><span class="s1">${formatNumber(data.totalStock / </span><span class="s13">1000000</span><span class="s1">)}</span><span class="s7">M sqm`</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>dataClassA.textContent = </span><span class="s7">`</span><span class="s1">${formatNumber(data.classA / </span><span class="s13">1000000</span><span class="s1">)}</span><span class="s7">M sqm`</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>dataVacancy.textContent = </span><span class="s7">`</span><span class="s1">${data.vacancy}</span><span class="s7">%`</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>dataAddressable.textContent = </span><span class="s7">`</span><span class="s1">${formatNumber(data.addressable)}</span><span class="s7"> sqm`</span><span class="s1">;</span></p>
-<p class="p11"><span class="s4"><span class="Apple-converted-space">                </span>chartIntro.textContent = </span><span class="s1">`This chart illustrates the composition of the </span><span class="s4">${city.charAt(</span><span class="s13">0</span><span class="s4">).toUpperCase() + city.slice(</span><span class="s13">1</span><span class="s4">)}</span><span class="s1"> office stock, highlighting the significant portion of Class B &amp; C spaces prime for transformation by Switchup.`</span><span class="s4">;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">const</span><span class="s1"> nonAddressableBC = data.classB_C - data.addressable;</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s10">if</span><span class="s1"> (marketChart) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>marketChart.destroy();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>marketChart = </span><span class="s10">new</span><span class="s1"> </span><span class="s14">Chart</span><span class="s1">(marketChartCanvas, {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>type: </span><span class="s7">'bar'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>data: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>labels: [city.charAt(</span><span class="s13">0</span><span class="s1">).toUpperCase() + city.slice(</span><span class="s13">1</span><span class="s1">)],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>datasets: [</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>label: </span><span class="s7">'Class A Stock'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>data: [data.classA],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>backgroundColor: </span><span class="s7">'#3D405B'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>label: </span><span class="s7">'Addressable B/C Stock'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>data: [data.addressable],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>backgroundColor: </span><span class="s7">'#81B29A'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                             </span>{</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>label: </span><span class="s7">'Other B/C Stock'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>data: [nonAddressableBC],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>backgroundColor: </span><span class="s7">'#E07A5F'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>]</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>options: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>responsive: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>maintainAspectRatio: </span><span class="s10">false</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>indexAxis: </span><span class="s7">'y'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>scales: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>x: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>stacked: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>title: { display: </span><span class="s10">true</span><span class="s1">, text: </span><span class="s7">'Square Meters (sqm)'</span><span class="s1"> },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>ticks: { callback: (value) =&gt; </span><span class="s7">`</span><span class="s1">${value / </span><span class="s13">1000000</span><span class="s1">}</span><span class="s7">M`</span><span class="s1"> }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>y: { stacked: </span><span class="s10">true</span><span class="s1"> }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>plugins: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>tooltip: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>callbacks: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>label: </span><span class="s10">function</span><span class="s1">(context) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s10">let</span><span class="s1"> label = context.dataset.label || </span><span class="s7">''</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s10">if</span><span class="s1"> (label) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>label += </span><span class="s7">': '</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s10">if</span><span class="s1"> (context.parsed.x !== </span><span class="s10">null</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>label += formatNumber(context.parsed.x) + </span><span class="s7">' sqm'</span><span class="s1">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s10">return</span><span class="s1"> label;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> tabLisbon = document.getElementById(</span><span class="s7">'tab-lisbon'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> tabPorto = document.getElementById(</span><span class="s7">'tab-porto'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tabLisbon.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>updateMarketData(</span><span class="s7">'lisbon'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>tabLisbon.classList.add(</span><span class="s7">'active-tab'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>tabPorto.classList.remove(</span><span class="s7">'active-tab'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>tabPorto.addEventListener(</span><span class="s7">'click'</span><span class="s1">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>updateMarketData(</span><span class="s7">'porto'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>tabPorto.classList.add(</span><span class="s7">'active-tab'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>tabLisbon.classList.remove(</span><span class="s7">'active-tab'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>updateMarketData(</span><span class="s7">'lisbon'</span><span class="s1">);</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> growthChartCanvas = document.getElementById(</span><span class="s7">'growthChart'</span><span class="s1">).getContext(</span><span class="s7">'2d'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">new</span><span class="s1"> </span><span class="s14">Chart</span><span class="s1">(growthChartCanvas, {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>type: </span><span class="s7">'line'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>data: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>labels: growthData.labels,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>datasets: [{</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>label: </span><span class="s7">'Managed SQM'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>data: growthData.sqm,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>borderColor: </span><span class="s7">'#A58A5C'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>backgroundColor: </span><span class="s7">'rgba(165, 138, 92, 0.2)'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>fill: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>tension: </span><span class="s13">0.4</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}]</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>responsive: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>maintainAspectRatio: </span><span class="s10">false</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>scales: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>y: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>beginAtZero: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>title: { display: </span><span class="s10">true</span><span class="s1">, text: </span><span class="s7">'Square Meters (sqm)'</span><span class="s1"> },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>ticks: { callback: (value) =&gt; </span><span class="s7">`</span><span class="s1">${formatNumber(value)}</span><span class="s7">`</span><span class="s1"> }</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>plugins: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>tooltip: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>callbacks: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>label: (context) =&gt; </span><span class="s7">`SQM: </span><span class="s1">${formatNumber(context.parsed.y)}</span><span class="s7">`</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>afterLabel: (context) =&gt; </span><span class="s7">`Est. Revenue: </span><span class="s1">${formatCurrency(growthData.revenue[context.dataIndex])}</span><span class="s7">`</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> totalCostsEl = document.getElementById(</span><span class="s7">'total-costs'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">const</span><span class="s1"> costChartCanvas = document.getElementById(</span><span class="s7">'costChart'</span><span class="s1">).getContext(</span><span class="s7">'2d'</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>totalCostsEl.textContent = formatCurrency(operationalData.total);</span></p>
-<p class="p9"><span class="s11"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s10">new</span><span class="s1"> </span><span class="s14">Chart</span><span class="s1">(costChartCanvas, {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>type: </span><span class="s7">'doughnut'</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>data: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>labels: </span><span class="s14">Object</span><span class="s1">.keys(operationalData).filter(key =&gt; key !== </span><span class="s7">'total'</span><span class="s1">),</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>datasets: [{</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>data: </span><span class="s14">Object</span><span class="s1">.values(operationalData).slice(</span><span class="s13">0</span><span class="s1">, -</span><span class="s13">1</span><span class="s1">),</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>backgroundColor: [</span><span class="s7">'#3D405B'</span><span class="s1">, </span><span class="s7">'#81B29A'</span><span class="s1">, </span><span class="s7">'#E07A5F'</span><span class="s1">, </span><span class="s7">'#F2CC8F'</span><span class="s1">, </span><span class="s7">'#BDBDBD'</span><span class="s1">],</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}]</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>},</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>responsive: </span><span class="s10">true</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>maintainAspectRatio: </span><span class="s10">false</span><span class="s1">,</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>plugins: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>legend: { position: </span><span class="s7">'bottom'</span><span class="s1"> },</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>tooltip: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>callbacks: {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>label: (context) =&gt; </span><span class="s7">`</span><span class="s1">${context.label}</span><span class="s7">: </span><span class="s1">${formatCurrency(context.parsed)}</span><span class="s7">`</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+<body class="text-slate-900">
+  <header class="bg-white/90 backdrop-blur border-b border-slate-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <p class="text-sm uppercase tracking-[0.2em] text-slate-500">The Curator</p>
+        <h1 class="text-3xl md:text-4xl font-bold">A-to-Z Product & Technical Specification</h1>
+      </div>
+      <div class="flex flex-wrap gap-3 text-sm">
+        <span class="px-3 py-1 bg-slate-100 rounded-full">Social Shopping</span>
+        <span class="px-3 py-1 bg-slate-100 rounded-full">AI Personalization</span>
+        <span class="px-3 py-1 bg-slate-100 rounded-full">React + Base44</span>
+        <span class="px-3 py-1 bg-slate-100 rounded-full">Mobile-First</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12 space-y-12">
+    <section class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8 md:p-10">
+      <h2 class="text-2xl font-semibold mb-4">Overview</h2>
+      <p class="text-lg text-slate-600 leading-relaxed">
+        The Curator is a next-generation social shopping platform that combines a TikTok-style swipe feed with AI-driven
+        personalization, social proof, and gamified rewards to transform jewelry discovery into an addictive, community-led experience.
+      </p>
+    </section>
+
+    <section class="grid lg:grid-cols-2 gap-8">
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">Core Experience</h2>
+        <ul class="space-y-3 text-slate-600">
+          <li><span class="font-semibold text-slate-800">Swipe-to-Discover:</span> Fullscreen vertical product cards with right-save, left-skip, double-tap like, long-press share.</li>
+          <li><span class="font-semibold text-slate-800">AI Recommendations:</span> Taste learning from votes, preferences, and friend activity to personalize feed ordering.</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">Social Shopping</h2>
+        <ul class="space-y-3 text-slate-600">
+          <li><span class="font-semibold text-slate-800">Friend Activity:</span> Real-time feed of purchases/likes and aggregated “Shop Your Friends’ Favorites.”</li>
+          <li><span class="font-semibold text-slate-800">Community Elements:</span> Comments, curator profiles, leaderboards, social proof overlays, live activity banners.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid lg:grid-cols-3 gap-8">
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h3 class="text-xl font-semibold mb-3">Gamification</h3>
+        <ul class="space-y-2 text-slate-600">
+          <li>Taste profile strength (0–100) with levels: Discovering → Connoisseur.</li>
+          <li>Daily streaks, milestones (“First Steps”, “Style Seeker”, “Tastemaker”).</li>
+          <li>Credits & earnings: referrals, cashback tiers, creator commissions.</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h3 class="text-xl font-semibold mb-3">Content & Inspiration</h3>
+        <ul class="space-y-2 text-slate-600">
+          <li>Short styling tutorials (30–90 seconds).</li>
+          <li>Influencer/curator picks and editorial collections.</li>
+          <li>AI-generated styling tips and complementary recommendations.</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h3 class="text-xl font-semibold mb-3">Premium Features</h3>
+        <ul class="space-y-2 text-slate-600">
+          <li>Premium $9.99/mo (10% cashback, early flash sales, ad-free).</li>
+          <li>VIP $19.99/mo (15% cashback, exclusive products, priority support).</li>
+          <li>Group shopping discounts (20% off for 3+ participants).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8 md:p-10">
+      <h2 class="text-2xl font-semibold mb-6">Database Schema (Base44 Entities)</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-600">
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold text-slate-800">User (built-in)</h3>
+            <p>id, email, full_name, role, created_date</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Product</h3>
+            <p>name, images[], price, buy_link, category, brand, is_hidden</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Vote</h3>
+            <p>user_email, product_id, rating (1–5)</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Purchase</h3>
+            <p>user_email, product_id, amount, commission_earned, shared_to_story, referred_by</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Collection</h3>
+            <p>user_email, name, product_ids[], is_public, cover_image</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Comment</h3>
+            <p>user_email, product_id, text, likes</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">FollowerRelation</h3>
+            <p>follower_email, following_email</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">UserProgress</h3>
+            <p>streak_days, best_streak, taste_profile_strength, total_curated, daily_swipes_today, last_active_date, milestones_reached[], style_preferences</p>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold text-slate-800">Credits</h3>
+            <p>user_email, balance, lifetime_earned</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Transaction</h3>
+            <p>user_email, amount (+/-), type, description, related_id</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Referral</h3>
+            <p>referrer_email, referred_email, referral_code, status, reward_claimed</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Notification</h3>
+            <p>user_email, type, title, message, link, is_read, image_url</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">PriceAlert</h3>
+            <p>user_email, product_id, target_price, original_price, is_active</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">FlashSale</h3>
+            <p>product_id, discount_percentage, ends_at, is_active, max_uses, current_uses</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">DailySpotlight</h3>
+            <p>date, product_ids[], theme</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">DailyChallenge</h3>
+            <p>date, title, description, reward_credits, requirement</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">ChallengeCompletion</h3>
+            <p>user_email, challenge_date, completed_at, reward_claimed</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">ProductSubmission</h3>
+            <p>submitted_by, product_url, status, product_id, notes, upvotes</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">CreatorStats</h3>
+            <p>approved_submissions, total_commissions, badge, referral_purchases</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">PremiumSubscription</h3>
+            <p>user_email, status, tier, start_date, end_date, auto_renew</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Withdrawal</h3>
+            <p>user_email, amount, status, payment_method, payment_email, processed_date, notes</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">GroupShoppingSession</h3>
+            <p>host_email, session_code, participant_emails[], expires_at, discount_percentage, is_active</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid lg:grid-cols-2 gap-8">
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">File Structure</h2>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>/pages: Discover, FriendActivity, Wishlist, Earnings, Admin, Premium, Collections, CollectionDetail, CuratorProfile, Feed</li>
+          <li>/components: discover, social, inspiration, elegance, gamification, viral, commerce, flash-sales, discovery, collections, wishlist, admin, premium, notifications, ai</li>
+          <li>/functions: scrapeProduct, trackPurchase, processReferral, checkPriceDrops, creditService</li>
+          <li>Layout.jsx, globals.css</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">Core Components</h2>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>TinderCard.jsx: swipeable card with drag, swipe callbacks, confetti on save.</li>
+          <li>ProductBottomSheet.jsx: detail view, recommendation reason, friends who liked.</li>
+          <li>LiveActivityFeed.jsx: real-time updates + urgency banners.</li>
+          <li>TasteProfilePanel.jsx: level, strength, streak visuals.</li>
+          <li>CreditsDisplay.jsx: balance, earnings, withdrawal CTA.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8 md:p-10">
+      <h2 class="text-2xl font-semibold mb-6">Key Business Logic</h2>
+      <div class="grid lg:grid-cols-2 gap-8 text-sm text-slate-600">
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold text-slate-800">AI Recommendations</h3>
+            <ol class="list-decimal list-inside space-y-1">
+              <li>Analyze voting history.</li>
+              <li>Compute category/brand affinity.</li>
+              <li>Score products (+30 top category, +20 top brand, +10 both).</li>
+              <li>Sort by score; if fewer than 5 votes, return shuffled list.</li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Streak Calculation</h3>
+            <ol class="list-decimal list-inside space-y-1">
+              <li>Compare last_active_date to today.</li>
+              <li>If yesterday, increment streak; else reset to 1.</li>
+              <li>Update best_streak and reset daily_swipes_today.</li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Taste Profile Strength</h3>
+            <p>strength = min(100, total_curated * 2). Levels: 0–19 Discovering, 20–49 Refined, 50–79 Sophisticated, 80–100 Connoisseur.</p>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold text-slate-800">Milestones</h3>
+            <p>Trigger at curated: 1, 5, 10, 25, 50, 100 and streak: 3, 7, 14, 30. On swipe, check unachieved milestones and display toast + confetti.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Credits & Cashback</h3>
+            <p>Referral bonus: $5. Cashback: Regular 5%, Premium 10%, VIP 15%. Creator commission: 10% if referred_by exists. Create Purchase, Transaction, and update Credits balance.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Swipe Flow</h3>
+            <ol class="list-decimal list-inside space-y-1">
+              <li>Swipe gesture or button.</li>
+              <li>Animate card exit; confetti on right swipe.</li>
+              <li>Create/update Vote, UserProgress, streak, milestones.</li>
+              <li>Increment index, render next product.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid lg:grid-cols-2 gap-8">
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">React Query Patterns</h2>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>Products: cache indefinitely, manual invalidation.</li>
+          <li>Votes & UserProgress: per-user; invalidate on actions.</li>
+          <li>Notifications: refetch every 30s. Flash sales: every 60s.</li>
+          <li>Mutations: invalidate on success to sync UI.</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+        <h2 class="text-2xl font-semibold mb-4">Base44 Integration</h2>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>Auth: base44.auth.me(), logout(), updateMe().</li>
+          <li>CRUD: base44.entities.Product.list(), filter(), create(), update(), delete().</li>
+          <li>Functions: base44.functions.invoke('scrapeProduct', { url }).</li>
+          <li>Integrations: SendEmail, InvokeLLM for scraping/AI.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-gradient-to-br from-white via-white to-amber-50 rounded-3xl shadow-sm border border-amber-100 p-8 md:p-10">
+      <h2 class="text-2xl font-semibold mb-4">Unique Value Proposition</h2>
+      <p class="text-slate-600 leading-relaxed mb-6">
+        The Curator blends TikTok engagement, Instagram social proof, Pinterest inspiration, AI personalization, and gamification psychology.
+      </p>
+      <ul class="grid md:grid-cols-2 gap-4 text-slate-700">
+        <li class="bg-white rounded-2xl p-4 border border-amber-100">Swipe mechanics + short-form styling videos.</li>
+        <li class="bg-white rounded-2xl p-4 border border-amber-100">Friend activity, leaderboards, and social proof overlays.</li>
+        <li class="bg-white rounded-2xl p-4 border border-amber-100">Editorial collections and AI styling guidance.</li>
+        <li class="bg-white rounded-2xl p-4 border border-amber-100">Progression loops: streaks, milestones, cashback, rewards.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-500">
+      The Curator — Complete product and technical blueprint for development.
+    </div>
+  </footer>
 </body>
 </html>
